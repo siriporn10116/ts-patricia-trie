@@ -1,6 +1,6 @@
 {
   "name": "ts-patricia-trie",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A radix tree that stores sparse string key sets by merging single-child chains.",
   "type": "module",
   "main": "src/index.js",
